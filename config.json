@@ -5,6 +5,7 @@
   "partirMovimientos": true,
   "fijoMarcado": true,
   "fijoMarcadoStaging": true,
+  "juezNivel2": true,
   "mobileMinVersion": { "ios": "1.21.0", "android": "1.21.0" },
   "mobileStoreUrl": {
     "ios": "https://apps.apple.com/app/id6791307843",
